@@ -1,38 +1,35 @@
-# Automation Testing Project
+# Basic Selenium Automation Project (Library Based)
 
 ## 📌 Project Description
-This project contains automation test scripts developed using Java.
-The goal of this project is to automate web application testing and reduce manual testing effort.
+This project demonstrates basic web automation using Selenium WebDriver with Java.
+The project is created using manually added Selenium library files (without Maven or TestNG).
 
 ## 🛠 Technologies Used
 - Java
 - Selenium WebDriver
-- Maven (if used)
 - ChromeDriver
-- Eclipse / IntelliJ
+- Manually added JAR libraries
 
 ## 📂 Project Structure
 Automation-Testing/
-│── src/
-│   └── TestScripts.java
-│── pom.xml (if Maven used)
+│── lib/ (Selenium JAR files)
+│── src/ (Java test file)
 │── README.md
 
-## ▶ How to Run the Project
-
-1. Install Java (JDK 8 or above)
-2. Install Eclipse or IntelliJ
-3. Add Selenium dependencies
-4. Run the Java file as "Run as Java Application"
-
-If using Maven:
-mvn clean install
-
 ## ✅ Features
-- Automated browser launching
-- Element identification using XPath / ID
-- Form submission automation
-- Basic validation checks
+- Launch Chrome browser
+- Open website
+- Verify page title
+- Perform search operation
+- Exception handling
+- Close browser properly
+
+## ▶ How to Run
+
+1. Install Java (JDK 8+)
+2. Add Selenium JAR files in project build path
+3. Download ChromeDriver
+4. Run the Java file as Java Application
 
 ## 👩‍💻 Author
 Supriya Hinge
